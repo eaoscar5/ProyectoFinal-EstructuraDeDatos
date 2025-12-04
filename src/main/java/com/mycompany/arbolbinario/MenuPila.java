@@ -125,12 +125,6 @@ public class MenuPila
             System.out.println("La pila esta vacia");
         else 
         {
-//            nodo act = inicio;
-//            while(act != null)
-//            {
-//                System.out.println(act.valor);
-//                act = act.sig;
-//            }
             
             nodo act = inicio;
             
